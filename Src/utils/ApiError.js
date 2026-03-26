@@ -11,13 +11,13 @@ class ApiError extends Error {
         this.data = null;
         this.message = message;
         this.success = false;
-        this.error = this.error;
+        this.error = error;
 
 
         if(stack){
             this.stack = stack;
         }else{
-            Error.captureStackTrace(this, this.constructor);xxx 
+            Error.captureStackTrace(this, this.constructor);
         }
 
     }
